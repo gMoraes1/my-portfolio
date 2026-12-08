@@ -5,7 +5,7 @@ import Avatar from "../../../../assets/images/avatar.jpg";
 import StyledButton from "../../../../components/StyledButton/StyledButton";
 import { AnimatedBackground } from "../../../../components/AnimatedBackground/AnimatedBackground";
 
-const RESUME_FILE = "/GustavoBackEndP.pdf";
+const RESUME_FILE = "/Gustavo-Moraes-Curriculo.pdf";
 const CONTACT_EMAIL = "gustavo.correiademoraes2006@gmail.com";
 
 const StyledHero = styled("div")(({ theme }) => ({

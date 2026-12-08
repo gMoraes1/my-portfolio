@@ -1,6 +1,6 @@
 import conversa from "../assets/images/imagensBackend/conversa.png";
 import SwaggerAI from "../assets/images/imagensBackend/SwaggerAi.png"
-import todoList from "../assets/images/imagensBackend/to-do-list.jpg";
+import incident from "../assets/images/imagensBackend/incident.png";
 
 export interface Project {
   title: string;
@@ -32,12 +32,12 @@ export const backendProjects: Project[] = [
     viewCodeLink: "https://github.com/gMoraes1/AI-Wellness-Recommendation-API",
   },
   {
-    title: "To-do List",
-    date: "Agosto 2025 – Setembro 2025",
+    title: "AI-Incident-Investigator",
+    date: "Julho 2026 – Setembro 2026",
     description:
-      "Aplicação web para gerenciamento de tarefas, permitindo adicionar, editar, concluir ou excluir atividades. Backend em Python com FastAPI e banco PostgreSQL para persistência. A aplicação sobe via Docker Compose com containers separados de PostgreSQL, FastAPI e o frontend em React.",
-    technologies: "React, Vite, Python, FastAPI, PostgreSQL, Docker, Docker Compose, CI/CD",
-    image: todoList,
-    viewCodeLink: "https://github.com/gMoraes1/to-do-list-completed",
+      "Plataforma de observabilidade com IA que automatiza a investigação de incidentes em aplicações distribuídas. Ingere e normaliza logs, agrupa e correlaciona eventos entre serviços e usa um LLM (Llama 3 via Ollama), com um motor de regras determinístico como fallback, para apontar a causa raiz provável, a severidade e ações corretivas, reduzindo o MTTR. Os incidentes aparecem em um dashboard React com métricas.",
+    technologies: "Python, FastAPI, SQLAlchemy (async), Alembic, PostgreSQL, Redis, OpenSearch, Ollama (Llama 3), JWT, React, TypeScript, Vite, TanStack Query, Docker Compose, Pytest e GitHub Actions",
+    image: incident,
+    viewCodeLink: "https://github.com/gMoraes1/AI-Incident-Investigator",
   },
 ];
